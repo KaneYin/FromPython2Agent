@@ -35,7 +35,7 @@ It is a working learning log, not a finished course. Every stage lists its real 
 
 ## Roadmap
 
-The two-digit folder prefixes define the learning order: `00 → 01 → 02 → 03 → 04 → 05 → 06`. Status legend: ✅ done · 🧪 exercise ready (TODOs for the learner) · 🚧 in progress or draft · 🗓️ planned.
+The two-digit folder prefixes define the learning order: `00 → 01 → 02 → 03 → 04 → 05 → 06 → 07`. Status legend: ✅ done · 🧪 exercise ready (TODOs for the learner) · 🚧 in progress or draft · 🗓️ planned.
 
 ```mermaid
 flowchart LR
@@ -45,6 +45,7 @@ flowchart LR
     D --> E[04 RAG]
     E --> F[05 Agents]
     F --> G[06 Backend]
+    G --> H[07 Parallelism]
 ```
 
 | Stage | Topic | What you build | Status |
@@ -56,6 +57,7 @@ flowchart LR
 | 04 | [RAG](04_rag/README.md) | Retrieval and generation with local [Ollama](https://ollama.com/) models | 🚧 demo |
 | 05 | [Agents](05_agents/README.md) | Tool-calling agent loop | 🚧 draft |
 | 06 | [Backend](06_backend/README.md) | Four-week [FastAPI](https://fastapi.tiangolo.com/) lab: API contracts, dependency injection, testing, uploads, Docker, auth | 🧪 study guides + TODO apps |
+| 07 | [Parallelism](07_parallelism/README.md) | Stanford [CS149](https://github.com/stanford-cs149/asst3) CUDA assignment: SAXPY, parallel scan, circle renderer | 🚧 starter code imported, not started |
 
 ### Next on the roadmap
 
@@ -110,6 +112,10 @@ Each lab is a Jupyter notebook (Chinese; the two-layer network also has an Engli
 ### 06 · Backend
 
 [FastAPI lab](06_backend/01_fastapi/README.md): a four-week path covering API contracts, dependency injection, testing with [pytest](https://docs.pytest.org/), MNIST image uploads, Docker and blog authorization, paired with an [ML workshop](90_resources/courses/fastapi/README.md).
+
+### 07 · Parallelism
+
+[CS149 Assignment 3](07_parallelism/01_cs149_asst3/README.md): upstream CUDA starter code (SAXPY, scan, circle renderer) from Stanford, imported unmodified as the foundation for GPU-based ML work.
 
 ### 90 · Resources
 
@@ -176,6 +182,7 @@ FromPython2Agent/
 ├── 04_rag/                  # basic Ollama RAG
 ├── 05_agents/               # tool-calling agent loop
 ├── 06_backend/              # four-week FastAPI lab
+├── 07_parallelism/          # CS149 CUDA assignment (parallel computing)
 ├── 90_resources/            # course archives, papers, notes, reference code
 ├── docs/                    # repository guide, code review log
 ├── INDEX.md                 # concept → slides / papers / code index
